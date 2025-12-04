@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mallika Naturals - Handmade Organic Soaps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  
+<header class="navbar">
+  <div class="logo">
+    <img src="images/mallikalogo2.png" alt="Mallika Logo">
+    <span class="brand-name">Mallika Naturals</span>
+  </div>
+
+  <!-- Hamburger menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="nav-menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#user-results">results</a></li>
+      <li><a href="#reviews">review</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Nature’s Touch, Woman’s Glow</h1>
+      <p>Indulge in the purity of handmade organic soaps, lovingly crafted from nature’s finest oils, herbs, and floral essences. Each bar is a gentle promise — of care, softness, and radiance for the woman who deserves only the best.</p>
+      <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Discover Mallika</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <h1 class="about-heading">About Our Soap</h1>
+
+    <div class="slider" id="slider">
+      <div class="slide active">
+        <div class="slide-content">
+          <img src="images/soap with herbs.png" alt="Soap Handmade">
+          <div class="slide-text">
+            <h2>Crafted with Love</h2>
+            <p>Each Mallika soap is handmade in small batches using the purest floral oils and herbs, inspired by timeless beauty traditions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <img src="images/ingredientssoap.png" alt="Natural Ingredients">
+          <div class="slide-text">
+            <h2>Pure Ingredients</h2>
+            <p>We use 100% organic coconut oil, rose essence, and shea butter — delivering a gentle touch and a radiant glow to your skin.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide">
+        <div class="slide-content">
+          <img src="images/making soap.png" alt="Eco Friendly">
+          <div class="slide-text">
+            <h2>Eco-Friendly Promise</h2>
+            <p>Every soap bar reflects our care for nature — crafted sustainably, cruelty-free, and packaged with love for you and the planet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="prev">‹</button>
+      <button id="next">›</button>
+    </div>
+
+    <button class="explore-btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+      Explore Our Collection
+    </button>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="shop-section">
+  <h2>Welcome to Our Collection</h2>
+
+  <div class="product-grid">
+    <!-- Soap 1 -->
+    <div class="product-card best">
+      <img src="images/soap1.jpg" alt="Lavender Soap" />
+      <h3>Lavender & Oatmeal</h3>
+      <p class="benefit">Soothing & calming</p>
+      <p class="price">$8</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+      <div class="tag">Best Seller</div>
+    </div>
+
+    <!-- Soap 2 -->
+    <div class="product-card new">
+      <img src="images/soap2.jpg" alt="Rose Soap" />
+      <h3>Rose & Honey</h3>
+      <p class="benefit">Gentle & moisturizing</p>
+      <p class="price">$9</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+      <div class="tag">New Arrival</div>
+    </div>
+
+    <!-- Soap 3 -->
+    <div class="product-card">
+      <img src="images/soap3.jpg" alt="Turmeric Soap" />
+      <h3>Turmeric & Neem</h3>
+      <p class="benefit">Purifying & healing</p>
+      <p class="price">$7</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 4 -->
+    <div class="product-card">
+      <img src="images/soap4.jpg" alt="Sandalwood Soap" />
+      <h3>Sandalwood & Saffron</h3>
+      <p class="benefit">Brightening & aromatic</p>
+      <p class="price">$10</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 5 -->
+    <div class="product-card">
+      <img src="images/soap5.png" alt="Mint & Green Tea Soap" />
+      <h3>Mint & Green Tea</h3>
+      <p class="benefit">Refreshing & rejuvenating</p>
+      <p class="price">$8</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 6 -->
+    <div class="product-card">
+      <img src="images/soap6.png" alt="Chamomile Soap" />
+      <h3>Chamomile & Honey</h3>
+      <p class="benefit">Calming & moisturizing</p>
+      <p class="price">$9</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 7 -->
+    <div class="product-card">
+      <img src="images/soap7.png" alt="Lavender & Lemon Soap" />
+      <h3>Lavender & Lemon</h3>
+      <p class="benefit">Refreshing & brightening</p>
+      <p class="price">$10</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 8 -->
+    <div class="product-card">
+      <img src="images/soap8.png" alt="Rose & Aloe Vera Soap" />
+      <h3>Rose & Aloe Vera</h3>
+      <p class="benefit">Hydrating & soothing</p>
+      <p class="price">$11</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 9 -->
+    <div class="product-card">
+      <img src="images/soap9.png" alt="Sandalwood & Rose Soap" />
+      <h3>Sandalwood & Rose</h3>
+      <p class="benefit">Aromatic & calming</p>
+      <p class="price">$12</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 10 -->
+    <div class="product-card">
+      <img src="images/soap10.png" alt="Turmeric & Lavender Soap" />
+      <h3>Turmeric & Lavender</h3>
+      <p class="benefit">Brightening & soothing</p>
+      <p class="price">$9</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 11 -->
+    <div class="product-card">
+      <img src="images/soap11.png" alt="Honey & Oatmeal Soap" />
+      <h3>Honey & Oatmeal</h3>
+      <p class="benefit">Nourishing & gentle</p>
+      <p class="price">$10</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+
+    <!-- Soap 12 -->
+    <div class="product-card">
+      <img src="images/soap12.png" alt="Lavender & Mint Soap" />
+      <h3>Lavender & Mint</h3>
+      <p class="benefit">Refreshing & calming</p>
+      <p class="price">$11</p>
+      <div class="button-group">
+        <button class="cart-btn">Add to Cart</button>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+      <div class="quantity-selector">
+        <button class="qty-btn">−</button>
+        <input type="text" value="1" class="qty-input" />
+        <button class="qty-btn">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin: 2rem;">
+    <a href="checkout.html" class="checkout-btn">Go to Checkout</a>
+  </div>
+</section>
+
+
+  <!-- User Results Section -->
+  <section id="user-results">
+    <h2>User Results & Reviews</h2>
+    <div id="results-container">
+      <div class="soap-card">
+        <img src="images/pimples1.png" alt="Aloe Vera Soap">
+        <h3>Aloe Vera Soap</h3>
+        <p>"My skin feels so hydrated and soft after using this!"</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="soap-card">
+        <img src="images/pimples2.png" alt="Rose Soap">
+        <h3>Rose Soap</h3>
+        <p>"Gentle on my sensitive skin and smells heavenly!"</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="soap-card">
+        <img src="images/pimples3.png" alt="Turmeric Soap">
+        <h3>Turmeric Soap</h3>
+        <p>"Helps brighten my skin and reduced small blemishes."</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="soap-card">
+        <img src="images/pimples4.png" alt="Charcoal Soap">
+        <h3>Charcoal Soap</h3>
+        <p>"Deep cleans pores and my face feels fresh every time."</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="soap-card">
+        <img src="images/pimples5.png" alt="Lavender Soap">
+        <h3>Lavender Soap</h3>
+        <p>"Relaxing scent and gentle for daily use."</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="soap-card">
+        <img src="images/pimples6.png" alt="Honey Soap">
+        <h3>Honey Soap</h3>
+        <p>"Makes my skin soft and smells naturally sweet!"</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+      </div>
+    </div>
+    <button id="results-left">&#10094;</button>
+    <button id="results-right">&#10095;</button>
+  </section>
+
+  <!-- Review Section -->
+  <!-- Review Section -->
+<section id="reviews" style="background-color: #fff0f5; padding: 60px 20px; width: 100vw; position: relative;">
+  <div style="max-width: 1200px; margin: auto; text-align: center;">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 20px; color: #4B2E2E;">What Our Customers Say</h2>
+    <p style="font-family: 'Poppins', sans-serif; font-size: 1.2rem; margin-bottom: 40px; color: #555;">Organic handmade soap that truly nourishes your skin!</p>
+
+    <div id="review-container" style="display: flex; gap: 20px; overflow-x: auto; scroll-behavior: smooth; padding-bottom: 20px; scroll-snap-type: x mandatory;">
+      <!-- Review Cards -->
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"The best soap I have ever used! My skin feels so soft and refreshed."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Ananya R.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Love the natural ingredients. Smells amazing and lasts long."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Priya K.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Finally found a soap that doesn’t irritate my sensitive skin."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Sahana P.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"My skin feels nourished and soft after every wash. Highly recommend!"</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Kavya M.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Beautiful packaging and amazing fragrance. A treat for the senses."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Rhea S.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"I love the Lavender Soap! It relaxes me after a long day."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Meera S.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Aloe Vera soap healed my dry patches perfectly."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Rohan P.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Turmeric soap made my skin glow naturally."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Anika M.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Charcoal soap feels so fresh and clean every morning."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Devika R.</h4>
+      </div>
+      <div style="flex: 0 0 300px; scroll-snap-align: start; background-color: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <p style="font-style: italic; color: #333; font-size: 1rem;">"Honey soap is amazing! My skin smells sweet and feels silky."</p>
+        <h4 style="margin-top: 15px; color: #4B2E2E; font-size: 1.1rem;">– Sameer K.</h4>
+      </div>
+    </div>
+
+    <button id="scroll-left" style="position: absolute; top: 50%; left: 0; transform: translateY(-50%); background-color: #e75480; color: #fff; border: none; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; font-size: 20px;">&#10094;</button>
+    <button id="scroll-right" style="position: absolute; top: 50%; right: 0; transform: translateY(-50%); background-color: #e75480; color: #fff; border: none; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; font-size: 20px;">&#10095;</button>
+
+    <div style="margin-top: 40px;">
+      <button id="show-form" style="background-color: #e75480; color: #fff; font-family: 'Poppins', sans-serif; font-size: 1.1rem; padding: 15px 30px; border: none; border-radius: 10px; cursor: pointer; transition: 0.3s;">
+        Submit Your Review
+      </button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Submit Review Form -->
+  <section id="submit-review" style="background-color: #fff8fb; padding: 60px 20px; width: 100vw; display: none;">
+    <div style="max-width: 600px; margin: auto; text-align: center;">
+      <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 20px; color: #4B2E2E;">Submit Your Review</h2>
+      <form style="display: flex; flex-direction: column; gap: 20px;" id="review-form">
+        <input type="text" name="name" placeholder="Your Name" required style="padding: 15px; font-size: 1rem; border: 1px solid #ccc; border-radius: 10px;">
+        <input type="email" name="email" placeholder="Your Email" required style="padding: 15px; font-size: 1rem; border: 1px solid #ccc; border-radius: 10px;">
+        <select name="rating" required style="padding: 15px; font-size: 1rem; border: 1px solid #ccc; border-radius: 10px;">
+          <option value="">Select Rating</option>
+          <option value="5">★★★★★ 5 - Excellent</option>
+          <option value="4">★★★★ 4 - Very Good</option>
+          <option value="3">★★★ 3 - Good</option>
+          <option value="2">★★ 2 - Fair</option>
+          <option value="1">★ 1 - Poor</option>
+        </select>
+        <textarea name="message" rows="5" placeholder="Write your review..." required style="padding: 15px; font-size: 1rem; border: 1px solid #ccc; border-radius: 10px;"></textarea>
+        <button type="submit" style="background-color: #e75480; color: #fff; font-family: 'Poppins', sans-serif; font-size: 1.1rem; padding: 15px; border: none; border-radius: 10px; cursor: pointer; transition: 0.3s;">Submit Review</button>
+      </form>
+    </div>
+  </section>
+   <!-- FAQ Section -->
+<section id="faq" class="faq-section" style="background-color: #ffe6f0; padding: 60px 20px;">
+  <div class="container" style="max-width: 900px; margin: auto;">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #c2185b; text-align: center; margin-bottom: 40px;">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="faq-item">
+      <button class="faq-question">What ingredients are used in Mallika soaps?</button>
+      <div class="faq-answer">
+        <p>We use 100% organic and natural ingredients like essential oils, herbs, and plant-based extracts. No chemicals or preservatives.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Are the soaps safe for sensitive skin?</button>
+      <div class="faq-answer">
+        <p>Yes! Our soaps are handcrafted and dermatologically tested to be safe for all skin types, including sensitive skin.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How long does one soap bar last?</button>
+      <div class="faq-answer">
+        <p>On average, our soap bars last 3–4 weeks depending on usage and storage conditions.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Do you offer international shipping?</button>
+      <div class="faq-answer">
+        <p>Yes! We ship worldwide. Shipping fees and delivery time vary by location.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact & Footer Section -->
+  <section id="contact" style="background-color: #ffe6f0; padding: 50px 0; font-family: Arial, sans-serif;">
+    <div style="max-width: 1200px; margin: auto; padding: 0 20px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: 50px;">
+        <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+          <h2 style="color: #d6336c;">Contact Us</h2>
+          <p>Email: <a href="mailto:info@mallikasoap.com" style="color:#d6336c;">info@mallikasoap.com</a></p>
+          <p>Phone: <a href="tel:+919876543210" style="color:#d6336c;">+91 98765 43210</a></p>
+          <p>Address: 123, Organic Lane, Hyderabad, India</p>
+        </div>
+        <div style="flex: 1; min-width: 250px;">
+          <h2 style="color: #d6336c;">Send a Message</h2>
+          <form>
+            <input type="text" placeholder="Your Name" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px;">
+            <input type="email" placeholder="Your Email" required style="width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px;">
+            <textarea placeholder="Your Message" required rows="4" style="width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px;"></textarea>
+            <button type="submit" style="background-color:#d6336c; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">Submit</button>
+          </form>
+        </div>
+      </div>
+      <div style="text-align:center; border-top:1px solid #d6336c; padding-top:20px;">
+        <p>&copy; 2025 Mallika Organic Soaps. All Rights Reserved.</p>
+        <div>
+          <a href="#" style="margin: 0 10px; color:#d6336c; text-decoration:none;">Facebook</a>|
+          <a href="#" style="margin: 0 10px; color:#d6336c; text-decoration:none;">Instagram</a>|
+          <a href="#" style="margin: 0 10px; color:#d6336c; text-decoration:none;">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
